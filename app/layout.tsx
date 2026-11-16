@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Joshua Iyoha | Portfolio",
-  description: "",
+  description: "Joshua Iyoha — Full-stack Developer & Digital Creative. Building thoughtful digital experiences through code and creativity.",
 };
 
 export default function RootLayout({
