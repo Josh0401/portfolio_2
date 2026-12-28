@@ -36,7 +36,7 @@ const skills = [
 ];
 
 const experience = [
-  { role: "Junior IT Coordinator / Graphic Designer", company: "Stevenhills Ltd · Mauritius", date: "Sep 2025 — Present", detail: "Coordinate day-to-day IT support, assist with hardware and software issues, maintain applications and create visual communication materials." },
+  { role: "Junior IT Coordinator / Graphic Designer", company: "Kirawa Ltd · Mauritius", date: "Sep 2025 — Present", detail: "Coordinate day-to-day IT support, assist with hardware and software issues, maintain applications and create visual communication materials." },
   { role: "Content Writer & WordPress Developer Intern", company: "TBI · Mauritius", date: "Jun 2025 — Aug 2025", detail: "Supported website content, WordPress updates and digital publishing tasks." },
   { role: "IT / Web Development", company: "AgroEase Ltd · Nigeria", date: "Oct 2023 — Present", detail: "Contribute to digital operations, website development and technology initiatives." },
   { role: "IT / Web Development", company: "Malachy Microfinance Bank · Nigeria", date: "Jun 2023 — Present", detail: "Support website and IT-related initiatives for the organisation." },
